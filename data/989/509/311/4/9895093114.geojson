@@ -9,7 +9,20 @@
     "geom:bbox":"34.31513,-3.52723,34.31513,-3.52723",
     "geom:latitude":-3.52723,
     "geom:longitude":34.31513,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"2403",
+    "gn:asciiname":"Mwanhuzi",
+    "gn:country_code":"TZ",
+    "gn:dem":1196,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132461,
+    "gn:latitude":-3.52723,
+    "gn:longitude":34.31513,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Mwanhuzi",
     "gn:population":21664,
+    "gn:timezone":"Africa/Dar_es_Salaam",
     "iso:country":"TZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108693155 (Meatu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132461: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132461"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093114,
-    "wof:lastmodified":1795747262,
+    "wof:lastmodified":1795933201,
     "wof:name":"Mwanhuzi",
     "wof:parent_id":1108693155,
     "wof:placetype":"locality",

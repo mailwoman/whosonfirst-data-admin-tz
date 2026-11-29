@@ -9,7 +9,20 @@
     "geom:bbox":"37.34331,-6.38395,37.34331,-6.38395",
     "geom:latitude":-6.38395,
     "geom:longitude":37.34331,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"0501",
+    "gn:asciiname":"Dumila",
+    "gn:country_code":"TZ",
+    "gn:dem":505,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132455,
+    "gn:latitude":-6.38395,
+    "gn:longitude":37.34331,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Dumila",
     "gn:population":40000,
+    "gn:timezone":"Africa/Dar_es_Salaam",
     "iso:country":"TZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421204027 (Kilosa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132455: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132455"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093111,
-    "wof:lastmodified":1795747262,
+    "wof:lastmodified":1795933201,
     "wof:name":"Dumila",
     "wof:parent_id":421204027,
     "wof:placetype":"locality",

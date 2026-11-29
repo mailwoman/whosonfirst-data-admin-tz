@@ -9,7 +9,20 @@
     "geom:bbox":"39.2893,-6.97558,39.2893,-6.97558",
     "geom:latitude":-6.97558,
     "geom:longitude":39.2893,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"0604",
+    "gn:asciiname":"Mwandege",
+    "gn:country_code":"TZ",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132460,
+    "gn:latitude":-6.97558,
+    "gn:longitude":39.2893,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Mwandege",
     "gn:population":45000,
+    "gn:timezone":"Africa/Dar_es_Salaam",
     "iso:country":"TZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421183841 (Mkuranga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132460: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132460"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093113,
-    "wof:lastmodified":1795747262,
+    "wof:lastmodified":1795933201,
     "wof:name":"Mwandege",
     "wof:parent_id":421183841,
     "wof:placetype":"locality",
