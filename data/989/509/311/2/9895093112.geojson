@@ -9,7 +9,20 @@
     "geom:bbox":"36.64657,-6.08125,36.64657,-6.08125",
     "geom:latitude":-6.08125,
     "geom:longitude":36.64657,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"0103",
+    "gn:asciiname":"Kibaigwa",
+    "gn:country_code":"TZ",
+    "gn:dem":1186,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132456,
+    "gn:latitude":-6.08125,
+    "gn:longitude":36.64657,
+    "gn:modification_date":"2024-12-02",
+    "gn:name":"Kibaigwa",
     "gn:population":50054,
+    "gn:timezone":"Africa/Dar_es_Salaam",
     "iso:country":"TZ",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108692895 (Kongwa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132456: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132456"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895093112,
-    "wof:lastmodified":1795747262,
+    "wof:lastmodified":1795933201,
     "wof:name":"Kibaigwa",
     "wof:parent_id":1108692895,
     "wof:placetype":"locality",
