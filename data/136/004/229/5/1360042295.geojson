@@ -28,6 +28,12 @@
     "lbl:bbox":"35.68,-2.17,35.72,-2.13",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8010996262837: \"d55d8918-66b6-477c-9239-3e0b603e4f53\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":149740
+        "gn:id":149740,
+        "ovtr:id":"d55d8918-66b6-477c-9239-3e0b603e4f53"
     },
     "wof:country":"TZ",
     "wof:geomhash":"aa17edbf0a5344f99010b700b0e4488a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360042295,
-    "wof:lastmodified":1566590776,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ssamunge",
     "wof:parent_id":421171979,
     "wof:placetype":"locality",

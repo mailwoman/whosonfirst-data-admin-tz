@@ -28,6 +28,12 @@
     "lbl:bbox":"31.11222,-1.8425,31.15222,-1.8025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8744637542157: \"d8662ab9-7f19-474b-bd78-231321fa9772\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":389739
+        "gn:id":389739,
+        "ovtr:id":"d8662ab9-7f19-474b-bd78-231321fa9772"
     },
     "wof:country":"TZ",
     "wof:geomhash":"9610ea0777f28fccdce2641aa421c9be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259445469,
-    "wof:lastmodified":1566590974,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kanyamisa",
     "wof:parent_id":1108693085,
     "wof:placetype":"locality",

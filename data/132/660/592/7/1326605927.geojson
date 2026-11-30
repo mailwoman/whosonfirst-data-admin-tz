@@ -28,6 +28,12 @@
     "lbl:bbox":"38.74667,-5.03667,38.78667,-4.99667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8701580051738: \"f616b8eb-bd4d-49ae-947a-3b2cb440fe77\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":156147
+        "gn:id":156147,
+        "ovtr:id":"f616b8eb-bd4d-49ae-947a-3b2cb440fe77"
     },
     "wof:country":"TZ",
     "wof:geomhash":"14ded046bbff631a5e9425dc81204270",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326605927,
-    "wof:lastmodified":1566590246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwetango",
     "wof:parent_id":1108692921,
     "wof:placetype":"locality",

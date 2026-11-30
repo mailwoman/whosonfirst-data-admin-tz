@@ -28,6 +28,12 @@
     "lbl:bbox":"38.71333,-6.75333,38.75333,-6.71333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8249737112163: \"5392e4cf-f621-4fdd-a661-e61a93657e43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":160205
+        "gn:id":160205,
+        "ovtr:id":"5392e4cf-f621-4fdd-a661-e61a93657e43"
     },
     "wof:country":"TZ",
     "wof:geomhash":"b648d394fdecbdda2fa52edaaca38539",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225952873,
-    "wof:lastmodified":1566590981,
+    "wof:lastmodified":1796066469,
     "wof:name":"Disunyara",
     "wof:parent_id":1108692949,
     "wof:placetype":"locality",

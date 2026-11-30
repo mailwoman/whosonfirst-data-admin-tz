@@ -26,6 +26,12 @@
     "lbl:bbox":"32.99667,-2.00333,33.03667,-1.96333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8107622446442: \"887f2383-7d26-43e5-a404-4dad5428d22a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":161016
+        "gn:id":161016,
+        "ovtr:id":"887f2383-7d26-43e5-a404-4dad5428d22a"
     },
     "wof:country":"TZ",
     "wof:geomhash":"397db0c2899b0bf0238e1ed5d84cc674",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1310195707,
-    "wof:lastmodified":1566590747,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bugolora",
     "wof:parent_id":1108693103,
     "wof:placetype":"locality",

@@ -9,11 +9,19 @@
     "geom:bbox":"35.702681,-6.206546,35.823586,-6.133973",
     "geom:latitude":-6.168972,
     "geom:longitude":35.764499,
+    "gn:population":765179,
     "iso:country":"TZ",
     "lbl:latitude":-6.181104,
     "lbl:longitude":35.746696,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":5.6,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 160196: \"geonameid=160196 name=Dodoma feature=P.PPLC country=TZ admin1=03 latitude=-6.17221 longitude=35.73947 population=765179\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/160196"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_approximate":1,
     "mz:is_current":1,
@@ -584,6 +592,7 @@
         "quattroshapes_pg",
         "quattroshapes"
     ],
+    "src:population":"geonames",
     "wd:wordcount":959,
     "wof:belongsto":[
         102191573,
@@ -621,10 +630,12 @@
         }
     ],
     "wof:id":421192689,
-    "wof:lastmodified":1722297091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dodoma",
     "wof:parent_id":421187957,
     "wof:placetype":"locality",
+    "wof:population":765179,
+    "wof:population_rank":11,
     "wof:repo":"whosonfirst-data-admin-tz",
     "wof:superseded_by":[],
     "wof:supersedes":[],

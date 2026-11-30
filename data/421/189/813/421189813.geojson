@@ -14,6 +14,12 @@
     "lbl:longitude":39.266396,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":6.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=421189813 name=\u039d\u03c4\u03bf\u03bd\u03c4\u03cc\u03bc\u03b1 language=ell privateuse=preferred: \"\u039d\u03c4\u03bf\u03bd\u03c4\u03cc\u03bc\u03b1 is the Greek name of Dodoma, a different city, and appears on the Dodoma record 421192689 as well.\"",
+            "property":"name:ell_x_preferred"
+        }
+    ],
     "mps:latitude":-6.783585,
     "mps:longitude":39.151748,
     "mz:hierarchy_label":1,
@@ -106,9 +112,6 @@
     ],
     "name:deu_x_preferred":[
         "Daressalam"
-    ],
-    "name:ell_x_preferred":[
-        "\u039d\u03c4\u03bf\u03bd\u03c4\u03cc\u03bc\u03b1"
     ],
     "name:ell_x_variant":[
         "\u039d\u03c4\u03b1\u03c1 \u03b5\u03c2 \u03a3\u03b1\u03bb\u03ac\u03bc"
@@ -623,7 +626,7 @@
         }
     ],
     "wof:id":421189813,
-    "wof:lastmodified":1690876131,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Dar es Salaam",
     "wof:parent_id":1108692955,

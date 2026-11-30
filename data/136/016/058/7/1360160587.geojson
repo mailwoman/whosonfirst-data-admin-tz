@@ -28,6 +28,12 @@
     "lbl:bbox":"38.71333,-5.23667,38.75333,-5.19667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8736125498102: \"240e2907-16b9-4482-a7b6-86664c0ed59f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":156265
+        "gn:id":156265,
+        "ovtr:id":"240e2907-16b9-4482-a7b6-86664c0ed59f"
     },
     "wof:country":"TZ",
     "wof:geomhash":"1825a973705cdaf0fcbe0deb78e56fea",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1360160587,
-    "wof:lastmodified":1566590773,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwamifua",
     "wof:parent_id":1108692921,
     "wof:placetype":"locality",

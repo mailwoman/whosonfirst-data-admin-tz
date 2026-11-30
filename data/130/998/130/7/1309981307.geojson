@@ -28,6 +28,12 @@
     "lbl:bbox":"30.69306,-2.47167,30.73306,-2.43167",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339364868289: \"d89deb5c-63be-484d-910a-0dcfe06b64ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":387434
+        "gn:id":387434,
+        "ovtr:id":"d89deb5c-63be-484d-910a-0dcfe06b64ad"
     },
     "wof:country":"TZ",
     "wof:geomhash":"d1823d5c8ba2fbbfd8ec40329b261ed9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309981307,
-    "wof:lastmodified":1566590781,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mu Rukurazo",
     "wof:parent_id":1108693095,
     "wof:placetype":"locality",

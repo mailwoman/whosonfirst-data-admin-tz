@@ -28,6 +28,12 @@
     "lbl:bbox":"33.83,-1.97,33.87,-1.93",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8687463581730: \"f5cb6798-5648-4aa4-b38c-4a46ee26c146\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":161122
+        "gn:id":161122,
+        "ovtr:id":"f5cb6798-5648-4aa4-b38c-4a46ee26c146"
     },
     "wof:country":"TZ",
     "wof:geomhash":"0ac93243eb061216e08f87ee058d94d5",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1242574905,
-    "wof:lastmodified":1566590877,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bitaraguru",
     "wof:parent_id":421187953,
     "wof:placetype":"locality",

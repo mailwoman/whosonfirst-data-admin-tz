@@ -28,6 +28,12 @@
     "lbl:bbox":"37.59595,-7.02909,37.63595,-6.98909",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8980003426263: \"e4eafdb4-7cf2-4c9b-ad91-57208118dc2a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":155297
+        "gn:id":155297,
+        "ovtr:id":"e4eafdb4-7cf2-4c9b-ad91-57208118dc2a"
     },
     "wof:country":"TZ",
     "wof:geomhash":"dce203971877fa85cb7491d2d9e7a0fb",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209905305,
-    "wof:lastmodified":1566590568,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maguruwe",
     "wof:parent_id":1108692941,
     "wof:placetype":"locality",

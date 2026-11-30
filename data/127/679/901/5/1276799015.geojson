@@ -29,6 +29,12 @@
     "lbl:bbox":"29.78222,-5.09778,29.82222,-5.05778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8356513251058: \"8ec721af-8102-43b3-bea2-ca448fb12e17\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":154479
+        "gn:id":154479,
+        "ovtr:id":"8ec721af-8102-43b3-bea2-ca448fb12e17"
     },
     "wof:country":"TZ",
     "wof:geomhash":"5f803e0d4b0d20143ebbb7c10b6b3020",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276799015,
-    "wof:lastmodified":1566590532,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mayobozi",
     "wof:parent_id":1108693065,
     "wof:placetype":"locality",

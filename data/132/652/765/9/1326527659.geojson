@@ -28,6 +28,12 @@
     "lbl:bbox":"37.51062,-3.4268,37.55062,-3.3868",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8495212867557: \"5eb9cd17-43d8-402d-a5f8-7864ff91eed9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11256913
+        "gn:id":11256913,
+        "ovtr:id":"5eb9cd17-43d8-402d-a5f8-7864ff91eed9"
     },
     "wof:country":"TZ",
     "wof:geomhash":"324254e6b2fe0c32b29ea9cbb8e50378",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326527659,
-    "wof:lastmodified":1566590279,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kilema Pofo",
     "wof:parent_id":421171043,
     "wof:placetype":"locality",

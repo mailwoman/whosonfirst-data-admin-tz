@@ -28,6 +28,12 @@
     "lbl:bbox":"33.93,-3.17,33.97,-3.13",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8171817830315: \"57110cf5-8b76-49d5-a8a9-d57b879688e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":159759
+        "gn:id":159759,
+        "ovtr:id":"57110cf5-8b76-49d5-a8a9-d57b879688e0"
     },
     "wof:country":"TZ",
     "wof:geomhash":"c9faf2bf580ce9d17d4566bbf35db386",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293918535,
-    "wof:lastmodified":1566590410,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guliguli",
     "wof:parent_id":1108693157,
     "wof:placetype":"locality",

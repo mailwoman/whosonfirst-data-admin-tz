@@ -28,6 +28,12 @@
     "lbl:bbox":"30.88806,-3.65833,30.92806,-3.61833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509137056440: \"b69ac9fd-e7bd-4978-bdf7-323839681e01\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":447870
+        "gn:id":447870,
+        "ovtr:id":"b69ac9fd-e7bd-4978-bdf7-323839681e01"
     },
     "wof:country":"TZ",
     "wof:geomhash":"077956e97e92544b015e1cdbdc3f9c16",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1326929507,
-    "wof:lastmodified":1566590250,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimbanga",
     "wof:parent_id":1108693059,
     "wof:placetype":"locality",

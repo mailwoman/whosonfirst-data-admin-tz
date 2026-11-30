@@ -28,6 +28,12 @@
     "lbl:bbox":"31.51333,-1.62,31.55333,-1.58",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8681528371419: \"d15d6082-714c-4fca-a928-18784b041d82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":157565
+        "gn:id":157565,
+        "ovtr:id":"d15d6082-714c-4fca-a928-18784b041d82"
     },
     "wof:country":"TZ",
     "wof:geomhash":"97f11c5c8fe669918128bc8a47ebf0e9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1242753211,
-    "wof:lastmodified":1566590876,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kikomelo",
     "wof:parent_id":1108693087,
     "wof:placetype":"locality",

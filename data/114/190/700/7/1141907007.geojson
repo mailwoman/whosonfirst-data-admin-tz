@@ -15,6 +15,13 @@
     "lbl:longitude":32.166605,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 159908: \"Geita\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/159908"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -203,6 +210,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":159908,
         "wd:id":"Q4622385"
     },
     "wof:country":"TZ",
@@ -218,7 +226,7 @@
         }
     ],
     "wof:id":1141907007,
-    "wof:lastmodified":1690876160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Geita",
     "wof:parent_id":1108693163,
     "wof:placetype":"locality",

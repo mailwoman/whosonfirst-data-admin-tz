@@ -28,6 +28,12 @@
     "lbl:bbox":"33.88,-1.60333,33.92,-1.56333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8893899775495: \"c1e99c60-0811-4358-8406-f447d92b2d85\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":151254
+        "gn:id":151254,
+        "ovtr:id":"c1e99c60-0811-4358-8406-f447d92b2d85"
     },
     "wof:country":"TZ",
     "wof:geomhash":"140f404dd630caee6be4fd4a960eae9c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226735249,
-    "wof:lastmodified":1566590996,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyakanga",
     "wof:parent_id":1108693121,
     "wof:placetype":"locality",

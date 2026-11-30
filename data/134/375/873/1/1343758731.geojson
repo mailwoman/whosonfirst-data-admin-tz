@@ -28,6 +28,12 @@
     "lbl:bbox":"34.80786,-8.22104,34.84786,-8.18104",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8497074286790: \"6e98066b-6800-4ee2-a6fe-ec687f8eb7d1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9256184
+        "gn:id":9256184,
+        "ovtr:id":"6e98066b-6800-4ee2-a6fe-ec687f8eb7d1"
     },
     "wof:country":"TZ",
     "wof:geomhash":"00fbab31baf98dc40b211c6bb243852f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343758731,
-    "wof:lastmodified":1566590361,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mkunyuwa",
     "wof:parent_id":1108693015,
     "wof:placetype":"locality",

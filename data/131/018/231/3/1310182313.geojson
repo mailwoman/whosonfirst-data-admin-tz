@@ -28,6 +28,12 @@
     "lbl:bbox":"32.45802,-2.6209,32.49802,-2.5809",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8847415881851: \"7147a21e-580a-4c7a-a528-61e65071416d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8549548
+        "gn:id":8549548,
+        "ovtr:id":"7147a21e-580a-4c7a-a528-61e65071416d"
     },
     "wof:country":"TZ",
     "wof:geomhash":"4f5ded2b5238217a5e774fb2e27a6e27",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310182313,
-    "wof:lastmodified":1566590738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyazenda",
     "wof:parent_id":1108693113,
     "wof:placetype":"locality",

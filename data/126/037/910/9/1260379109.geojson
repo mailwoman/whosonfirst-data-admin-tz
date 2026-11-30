@@ -28,6 +28,12 @@
     "lbl:bbox":"39.58,-10.95333,39.62,-10.91333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8780581990561: \"cd1cc7ee-b104-4791-8745-bfcd1d4a2976\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":877973
+        "gn:id":877973,
+        "ovtr:id":"cd1cc7ee-b104-4791-8745-bfcd1d4a2976"
     },
     "wof:country":"TZ",
     "wof:geomhash":"8d447a7f70275795dcd8702803931e95",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1260379109,
-    "wof:lastmodified":1566590654,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mchichira",
     "wof:parent_id":1108692975,
     "wof:placetype":"locality",

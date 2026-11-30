@@ -28,6 +28,12 @@
     "lbl:bbox":"36.66333,-3.35333,36.70333,-3.31333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8037692835576: \"0b95c4f3-202f-4a52-b61e-fd57982f7741\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":150863
+        "gn:id":150863,
+        "ovtr:id":"0b95c4f3-202f-4a52-b61e-fd57982f7741"
     },
     "wof:country":"TZ",
     "wof:geomhash":"20e394985725bc7ece6fa2746664f5a0",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226816317,
-    "wof:lastmodified":1566590986,
+    "wof:lastmodified":1796066469,
     "wof:name":"Olturoto",
     "wof:parent_id":421175227,
     "wof:placetype":"locality",

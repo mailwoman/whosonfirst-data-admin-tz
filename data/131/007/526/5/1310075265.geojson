@@ -28,6 +28,12 @@
     "lbl:bbox":"34.46333,-4.45333,34.50333,-4.41333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8269568545885: \"e810692c-88f8-4884-a83e-9ab7d915dce5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":158074
+        "gn:id":158074,
+        "ovtr:id":"e810692c-88f8-4884-a83e-9ab7d915dce5"
     },
     "wof:country":"TZ",
     "wof:geomhash":"c2a7702c0987726d50c799d4fc3e3c1b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310075265,
-    "wof:lastmodified":1566590722,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kengege",
     "wof:parent_id":1108693023,
     "wof:placetype":"locality",

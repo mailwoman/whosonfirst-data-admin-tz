@@ -28,6 +28,12 @@
     "lbl:bbox":"33.76333,-2.32,33.80333,-2.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8201393644831: \"1a273f6f-283a-4a57-add5-9d8c50b35478\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":160636
+        "gn:id":160636,
+        "ovtr:id":"1a273f6f-283a-4a57-add5-9d8c50b35478"
     },
     "wof:country":"TZ",
     "wof:geomhash":"857e838c6b8a7d1f45ef8e3eea9aaccd",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276478983,
-    "wof:lastmodified":1566590527,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chamgassa",
     "wof:parent_id":1108693159,
     "wof:placetype":"locality",

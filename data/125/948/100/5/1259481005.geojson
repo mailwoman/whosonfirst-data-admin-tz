@@ -28,6 +28,12 @@
     "lbl:bbox":"37.48,-3.28667,37.52,-3.24667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8507820985711: \"f1b8c709-9fe3-4ed5-80ce-fe8e7a8a3334\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":156547
+        "gn:id":156547,
+        "ovtr:id":"f1b8c709-9fe3-4ed5-80ce-fe8e7a8a3334"
     },
     "wof:country":"TZ",
     "wof:geomhash":"0a154f057d54df3c03b2606a166f00d6",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259481005,
-    "wof:lastmodified":1566590946,
+    "wof:lastmodified":1796066469,
     "wof:name":"Komalyango",
     "wof:parent_id":421171043,
     "wof:placetype":"locality",

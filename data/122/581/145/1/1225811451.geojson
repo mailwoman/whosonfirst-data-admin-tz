@@ -28,6 +28,12 @@
     "lbl:bbox":"38.76333,-5.27,38.80333,-5.23",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644816902933: \"383894fb-d6c4-445c-a9fb-cfa2c680919d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":156159
+        "gn:id":156159,
+        "ovtr:id":"383894fb-d6c4-445c-a9fb-cfa2c680919d"
     },
     "wof:country":"TZ",
     "wof:geomhash":"39e8462a94ab50d99788ca482cd5fbd7",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225811451,
-    "wof:lastmodified":1566591017,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwemsara",
     "wof:parent_id":1108692921,
     "wof:placetype":"locality",

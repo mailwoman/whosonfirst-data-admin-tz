@@ -28,6 +28,12 @@
     "lbl:bbox":"33.88,-3.37,33.92,-3.33",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8211890648774: \"56d43452-2d8e-4381-9ae5-202559c3620b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":154438
+        "gn:id":154438,
+        "ovtr:id":"56d43452-2d8e-4381-9ae5-202559c3620b"
     },
     "wof:country":"TZ",
     "wof:geomhash":"dff63424c676802b236ebd6310938af9",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293920443,
-    "wof:lastmodified":1566590438,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mbalagane",
     "wof:parent_id":1108693157,
     "wof:placetype":"locality",

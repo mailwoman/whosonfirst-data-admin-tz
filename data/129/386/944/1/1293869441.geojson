@@ -28,6 +28,12 @@
     "lbl:bbox":"34.31333,-1.65333,34.35333,-1.61333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885390818007: \"7ab7ec10-6155-4649-b4cd-06561d8173c0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":155234
+        "gn:id":155234,
+        "ovtr:id":"7ab7ec10-6155-4649-b4cd-06561d8173c0"
     },
     "wof:country":"TZ",
     "wof:geomhash":"4a52dbfc3d668f1ec94b7f01f283dcd8",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1293869441,
-    "wof:lastmodified":1566590476,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maji Moto",
     "wof:parent_id":421170243,
     "wof:placetype":"locality",

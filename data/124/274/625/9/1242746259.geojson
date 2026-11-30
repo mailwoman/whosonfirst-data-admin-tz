@@ -26,6 +26,12 @@
     "lbl:bbox":"30.46706,-6.85201,30.50706,-6.81201",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8333975687928: \"e339aaba-8d64-49c0-918f-d3affe1bb689\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":158364
+        "gn:id":158364,
+        "ovtr:id":"e339aaba-8d64-49c0-918f-d3affe1bb689"
     },
     "wof:country":"TZ",
     "wof:geomhash":"f2ccbf9416e37e603ecf97113a232cb7",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1242746259,
-    "wof:lastmodified":1566590870,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kapalamasenga",
     "wof:parent_id":1108693149,
     "wof:placetype":"locality",

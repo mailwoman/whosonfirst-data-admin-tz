@@ -28,6 +28,12 @@
     "lbl:bbox":"37.51333,-3.30333,37.55333,-3.26333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8615219418086: \"59b515c0-8b50-49c3-95d0-eeae8dc4356c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":157358
+        "gn:id":157358,
+        "ovtr:id":"59b515c0-8b50-49c3-95d0-eeae8dc4356c"
     },
     "wof:country":"TZ",
     "wof:geomhash":"f5291304035de6c87388165ce5f0c15c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1226334641,
-    "wof:lastmodified":1566591001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kimangaro",
     "wof:parent_id":421171043,
     "wof:placetype":"locality",

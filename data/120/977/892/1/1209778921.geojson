@@ -28,6 +28,12 @@
     "lbl:bbox":"38.91333,-5.05333,38.95333,-5.01333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8981405927581: \"6c3b1372-cd25-438b-9fa2-472fbbf3cfca\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":154769
+        "gn:id":154769,
+        "ovtr:id":"6c3b1372-cd25-438b-9fa2-472fbbf3cfca"
     },
     "wof:country":"TZ",
     "wof:geomhash":"33dee704e0bb80718b672d84abda4f41",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209778921,
-    "wof:lastmodified":1566590573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Marembwe",
     "wof:parent_id":421188923,
     "wof:placetype":"locality",

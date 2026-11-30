@@ -28,6 +28,12 @@
     "lbl:bbox":"30.96222,-1.71944,31.00222,-1.67944",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624353326051: \"a439266c-dc3c-4cf6-8643-81c88d48b140\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":442773
+        "gn:id":442773,
+        "ovtr:id":"a439266c-dc3c-4cf6-8643-81c88d48b140"
     },
     "wof:country":"TZ",
     "wof:geomhash":"38ee5759f333fa4a6b2b2db12034ed0f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1276187295,
-    "wof:lastmodified":1566590496,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ahakishake",
     "wof:parent_id":1108693085,
     "wof:placetype":"locality",

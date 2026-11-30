@@ -28,6 +28,12 @@
     "lbl:bbox":"35.78,-7.42,35.82,-7.38",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8940433493625: \"4d6ee00d-dd0d-4fad-837b-79363cf9cd22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":151072
+        "gn:id":151072,
+        "ovtr:id":"4d6ee00d-dd0d-4fad-837b-79363cf9cd22"
     },
     "wof:country":"TZ",
     "wof:geomhash":"7655ca714dfb5890c77cb5be2d123ac8",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1225945177,
-    "wof:lastmodified":1566590979,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyangolo",
     "wof:parent_id":421187959,
     "wof:placetype":"locality",

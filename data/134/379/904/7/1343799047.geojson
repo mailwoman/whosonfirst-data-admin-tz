@@ -28,6 +28,12 @@
     "lbl:bbox":"33.89667,-2.32,33.93667,-2.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8365543535098: \"9b7bc819-83e2-462b-b453-8516fbb6ff0b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":157644
+        "gn:id":157644,
+        "ovtr:id":"9b7bc819-83e2-462b-b453-8516fbb6ff0b"
     },
     "wof:country":"TZ",
     "wof:geomhash":"7c5972c2e028665abf076dfa796954be",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343799047,
-    "wof:lastmodified":1566590323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kijeleshi",
     "wof:parent_id":1108693159,
     "wof:placetype":"locality",

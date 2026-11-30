@@ -28,6 +28,12 @@
     "lbl:bbox":"33.58,-2.42,33.62,-2.38",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8394810284389: \"6ac4465c-fc35-4c6d-9260-9cef0ba385ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":151152
+        "gn:id":151152,
+        "ovtr:id":"6ac4465c-fc35-4c6d-9260-9cef0ba385ed"
     },
     "wof:country":"TZ",
     "wof:geomhash":"3d047d67822b23ca8dac9e311955605b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1327064803,
-    "wof:lastmodified":1566590230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nyametembe",
     "wof:parent_id":1108693159,
     "wof:placetype":"locality",

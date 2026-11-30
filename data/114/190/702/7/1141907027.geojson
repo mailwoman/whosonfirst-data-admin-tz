@@ -15,6 +15,13 @@
     "lbl:longitude":37.370008,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 877378: \"Tunduru\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/877378"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -221,6 +228,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":877378,
         "wd:id":"Q1514015"
     },
     "wof:country":"TZ",
@@ -236,7 +244,7 @@
         }
     ],
     "wof:id":1141907027,
-    "wof:lastmodified":1690876160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tunduru",
     "wof:parent_id":1108692985,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"34.50593,-3.91894,34.54593,-3.87894",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8064352324215: \"73d93993-ee72-445d-bfe9-4f6fba5e83ed\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8552849
+        "gn:id":8552849,
+        "ovtr:id":"73d93993-ee72-445d-bfe9-4f6fba5e83ed"
     },
     "wof:country":"TZ",
     "wof:geomhash":"8da52ad663ba7b509aa039d104c0cefe",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209786063,
-    "wof:lastmodified":1566590580,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mwanyomb",
     "wof:parent_id":1108693155,
     "wof:placetype":"locality",

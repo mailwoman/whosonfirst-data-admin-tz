@@ -28,6 +28,12 @@
     "lbl:bbox":"35.11333,-4.32,35.15333,-4.28",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8806044165388: \"6f2b607c-fada-4bba-9ed9-a185d6e4637e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":161200
+        "gn:id":161200,
+        "ovtr:id":"6f2b607c-fada-4bba-9ed9-a185d6e4637e"
     },
     "wof:country":"TZ",
     "wof:geomhash":"8ec690ebd7d9f872d6f0ac1783e1c602",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243119785,
-    "wof:lastmodified":1566590927,
+    "wof:lastmodified":1796066469,
     "wof:name":"Basodesh",
     "wof:parent_id":421171039,
     "wof:placetype":"locality",

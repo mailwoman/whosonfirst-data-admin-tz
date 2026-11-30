@@ -28,6 +28,12 @@
     "lbl:bbox":"31.94667,-2.77,31.98667,-2.73",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672680193557: \"eba56bbc-23c2-4c22-a66c-5872e0fb1508\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":160574
+        "gn:id":160574,
+        "ovtr:id":"eba56bbc-23c2-4c22-a66c-5872e0fb1508"
     },
     "wof:country":"TZ",
     "wof:geomhash":"c8fed708eba5c4793f3efdc432e1743b",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1310255713,
-    "wof:lastmodified":1566590715,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chankurongo",
     "wof:parent_id":1108693163,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"31.12278,-1.74361,31.16278,-1.70361",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8624578798638: \"62ffd4f4-0d46-4a23-a6a0-321aa5d707c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":389758
+        "gn:id":389758,
+        "ovtr:id":"62ffd4f4-0d46-4a23-a6a0-321aa5d707c1"
     },
     "wof:country":"TZ",
     "wof:geomhash":"d6fb97230b4dbe31ea034949e576d7e9",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1309871305,
-    "wof:lastmodified":1566590798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ihembe I",
     "wof:parent_id":1108693085,
     "wof:placetype":"locality",

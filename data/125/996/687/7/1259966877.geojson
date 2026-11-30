@@ -28,6 +28,12 @@
     "lbl:bbox":"33.51333,-2.78667,33.55333,-2.74667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8978244733825: \"dec16bff-5ea9-4d0c-b798-d1cb7f5a334f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":152187
+        "gn:id":152187,
+        "ovtr:id":"dec16bff-5ea9-4d0c-b798-d1cb7f5a334f"
     },
     "wof:country":"TZ",
     "wof:geomhash":"f129809e6a175df918b8f2ec44e1130a",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259966877,
-    "wof:lastmodified":1566590939,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mwawuchuma",
     "wof:parent_id":1108693111,
     "wof:placetype":"locality",

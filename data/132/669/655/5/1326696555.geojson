@@ -28,6 +28,12 @@
     "lbl:bbox":"38.91333,-5.55333,38.95333,-5.51333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8916242907391: \"d6635bcd-1cc2-45fc-a0a9-a897c30cadb5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":153868
+        "gn:id":153868,
+        "ovtr:id":"d6635bcd-1cc2-45fc-a0a9-a897c30cadb5"
     },
     "wof:country":"TZ",
     "wof:geomhash":"67e5a97be59b6d575e1fe63eb86117c2",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326696555,
-    "wof:lastmodified":1566590246,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mikunguni",
     "wof:parent_id":421203229,
     "wof:placetype":"locality",

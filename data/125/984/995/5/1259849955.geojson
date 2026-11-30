@@ -28,6 +28,12 @@
     "lbl:bbox":"34.00134,-3.96973,34.04134,-3.92973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8081173127621: \"4f024f5d-80a4-46c5-af80-18fdef5a821e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8552852
+        "gn:id":8552852,
+        "ovtr:id":"4f024f5d-80a4-46c5-af80-18fdef5a821e"
     },
     "wof:country":"TZ",
     "wof:geomhash":"a1fb6d403ec248bec7c6a98e03fba72d",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1259849955,
-    "wof:lastmodified":1566590949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bulegela",
     "wof:parent_id":1108693077,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"38.29667,-4.60333,38.33667,-4.56333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8631283277083: \"f55f38b8-1aa4-4bd8-82ce-c3bdd998f467\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":156164
+        "gn:id":156164,
+        "ovtr:id":"f55f38b8-1aa4-4bd8-82ce-c3bdd998f467"
     },
     "wof:country":"TZ",
     "wof:geomhash":"b44de233e130bd5da784d0191fcbca3f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1343527681,
-    "wof:lastmodified":1566590307,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwemiangwa",
     "wof:parent_id":421175229,
     "wof:placetype":"locality",

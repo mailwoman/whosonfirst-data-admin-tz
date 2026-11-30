@@ -28,6 +28,12 @@
     "lbl:bbox":"33.04512,-3.27888,33.08512,-3.23888",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275666792421: \"e4cfbb9e-41c2-47a9-ab5f-5aba90802a5b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8551134
+        "gn:id":8551134,
+        "ovtr:id":"e4cfbb9e-41c2-47a9-ab5f-5aba90802a5b"
     },
     "wof:country":"TZ",
     "wof:geomhash":"7d1578b91dc4e076664d3586cd1c0f38",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1243343595,
-    "wof:lastmodified":1566590910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chasalawe",
     "wof:parent_id":1108693111,
     "wof:placetype":"locality",

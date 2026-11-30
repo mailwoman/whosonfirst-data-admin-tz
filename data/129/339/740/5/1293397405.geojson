@@ -28,6 +28,12 @@
     "lbl:bbox":"35.41333,-5.25333,35.45333,-5.21333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8718948279729: \"87075457-8db0-4cab-b479-13f8c216043c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -40,7 +46,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":156244
+        "gn:id":156244,
+        "ovtr:id":"87075457-8db0-4cab-b479-13f8c216043c"
     },
     "wof:country":"TZ",
     "wof:geomhash":"6718fb20771e180b4384df8139b1c47f",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1293397405,
-    "wof:lastmodified":1566590417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kwa Mtoro",
     "wof:parent_id":1108692901,
     "wof:placetype":"locality",
